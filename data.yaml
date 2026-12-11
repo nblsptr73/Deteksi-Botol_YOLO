@@ -1,0 +1,10 @@
+path: ./dataset
+train: images/train
+val: images/valid
+test: images/test
+
+names:
+  0: Damaged_Cap
+  1: Damaged_Label
+  2: Dented
+  3: Normal
